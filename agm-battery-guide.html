@@ -46,7 +46,7 @@ button{background:var(--acc);color:#111;border:0;border-radius:6px;padding:.55re
   "headline": "AGM Battery Guide: 50% DoD and the GPL-31T",
   "description": "Four 105 Ah Lifeline GPL-31T batteries cover the cabin calculator at 50 percent depth of discharge. Absorption at 77 F is 14.30 V.",
   "datePublished": "2026-10-03",
-  "dateModified": "2026-10-06",
+  "dateModified": "2026-12-29",
   "author": {
     "@type": "Person",
     "name": "Jeremy Panasuk",
@@ -85,7 +85,7 @@ button{background:var(--acc);color:#111;border:0;border-radius:6px;padding:.55re
 <nav class="small" aria-label="Breadcrumb"><a href="/">Home</a> · <a href="topics.html#guides">Guides</a> · AGM battery guide</nav>
 <main>
 <h1>AGM Battery Guide: 50% Depth of Discharge and a 105 Ah Battery</h1>
-<p class="sub">Published October 3, 2026. Updated October 6, 2026. Built by <a href="/about.html">Jeremy Panasuk</a>.</p>
+<p class="sub">Published October 3, 2026. Updated December 29, 2026. Built by <a href="/about.html">Jeremy Panasuk</a>.</p>
 <div class="answer-box"><strong>Direct answer:</strong> Lifeline says to size the rated capacity at least twice the capacity the load requires, so average depth of discharge stays at 50% of the 20-hour rating. This site’s calculator already divides by 0.50 for AGM, and it also multiplies by 1.25 before that division. Those are not the same step. For the cabin’s 1,000 Wh/day and 2 days at 12 V, the calculator is (1,000 × 2 × 1.25) ÷ 12 ÷ 0.50 = 416.7 Ah. A GPL-31T is 12 V and 105 Ah at the 20-hour rate. 416.7 ÷ 105 = 3.97, so three batteries (315 Ah) are short and four (420 Ah) cover it.</div>
 <p>The <a href="what-size-battery-bank-for-off-grid-cabin.html">cabin page</a> already prints about 417 Ah for this AGM case and about 260 Ah for the same loads at 0.80 on LiFePO4. This page is the battery count and the charge profile that 417 Ah has to sit on. It is not a second cabin formula.</p>
 
@@ -108,6 +108,7 @@ button{background:var(--acc);color:#111;border:0;border-radius:6px;padding:.55re
 <h2>A common mistake</h2>
 <p>Using the lithium 0.80 depth of discharge on an AGM bank because the cabin table’s first column is 260 Ah. That 260 Ah figure is the 0.80 case. At 0.50 the same inputs are 416.7 Ah, and three 105 Ah batteries do not reach it. The paired mistake is a lithium charger profile: equalization disabled and no temperature compensation is the Battle Born instruction, and Lifeline’s FAQ asks for temperature compensation. Hydrogen rules below are also not optional just because the comparison table calls hydrogen emissions “generally negligible unless severely overcharged.”</p>
 
+<p>Powering an automatic gate? See <a href="best-battery-for-mighty-mule-gate-opener.html">best battery for Mighty Mule gate openers</a>, which looks up the battery by opener model.</p>
 <h2>Limits, and when to call a pro</h2>
 <p>Section 6.1 says hydrogen can ignite at concentrations as low as 4% in air, and “never install a Lifeline AGM battery in a sealed or an airtight container.” The FAQ repeats it: do not install these batteries in a sealed container or enclosure, because hydrogen released during storage, charging, or discharging must be ventilated to prevent ignition and/or explosion. Section 6.2: sulfuric acid can cause chemical burns; if electrolyte is displaced, avoid skin, eyes, and clothing, flush with water, and call a physician immediately. Section 6.3: a short across the terminals can cause severe burns and is a potential fire hazard. Remove metal jewelry and use insulated tools. A battery compartment in a boat or an RV that you cannot prove is ventilated is the point to stop and get someone who will. Float voltages that differ by more than 0.6 V on 12 V batteries, after the first month or two, are the manual’s cue for a conditioning charge in section 5.5. This page does not rewrite that procedure.</p>
 
